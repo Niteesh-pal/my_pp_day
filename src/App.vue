@@ -89,12 +89,13 @@ function yesClicked() {
           />
         </div>
       </div>
-    </div>
-    <div>
+      <div>
     <p> I love you so much ❤️</p>
     </br>
     <p> we will never be get apart</p>
     </div>
+    </div>
+    
   </div>
 </template>
 
